@@ -1,0 +1,16 @@
+{
+  "name": "学习计划 · 第14–19周",
+  "short_name": "学习计划",
+  "description": "期末六周：数学一 / 英语一 / 数字信号处理",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4f8",
+  "theme_color": "#3b6ef6",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
